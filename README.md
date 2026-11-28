@@ -1,4 +1,4 @@
-# **Real-time raymarching** 
+# **Really fast sphere-tracing with Vulkan RTX** 
 
 ## **I. Abstract** 
 
