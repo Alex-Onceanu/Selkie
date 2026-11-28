@@ -1,4 +1,4 @@
-# **Really fast sphere-tracing with Vulkan RTX** 
+# **Pretty fast sphere-tracing with Vulkan RTX** 
 
 ## **I. Abstract** 
 
@@ -161,8 +161,3 @@ https://docs.vulkan.org/guide/latest/extensions/ray_tracing.html
 https://docs.indreams.me/en/game-info/what-is-dreams 
 
 https://store.steampowered.com/app/661920/Claybook/ 
-
-
-
-9 
-
