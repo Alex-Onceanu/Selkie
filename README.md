@@ -1,4 +1,4 @@
-# **Pretty fast sphere-tracing with Vulkan RTX** 
+# **Faster raymarching by using Vulkan's ray-tracing pipeline** 
 
 ## **I. Abstract** 
 
@@ -15,10 +15,6 @@ Figure 2: Smooth blending of deformed primitives
 ## **II. Motivation** 
 
 For my IGR201 solar system project last October, I did the rendering entirely with raytracing in an OpenGL fragment shader. So when I learned the only constraint for the IGR202 final project was raytracing, I decided to explore something different than last time. I had heard about modern GPUs having dedicated raytracing cores, and I wanted to explore this path of real-time raytracing. Since OpenGL only supports rasterization, I decided to go with Vulkan because it’s open-source, industry standard and the modern successor of OpenGL. 
-
-<img width="798" height="470" alt="Screenshot 2026-11-28 at 17 10 15" src="https://github.com/user-attachments/assets/fe350146-cbc4-445f-b1f0-37e3564db2e6" />
-
-Figure 3: The solar system project 
 
 So I didn’t start with zero knowledge : I already had the experience of IGR201 for writing a small raytracer, and last year I followed the official Vulkan tutorial (so I already knew how to write the 1000 necessary lines of code to render a triangle). My primary goal with this project was to get good at Vulkan. 
 
